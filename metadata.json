@@ -1,0 +1,6 @@
+{
+  "name": "LeadOS",
+  "description": "A clean, custom, high-speed lead management platform with AI smart paste, manual entry, bulk CSV imports, custom lists, and proactive rule warnings",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
